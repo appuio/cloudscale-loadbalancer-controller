@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:3.21 as runtime
+FROM docker.io/library/alpine:3.25 as runtime
 
 RUN \
   apk add --update --no-cache \
